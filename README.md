@@ -166,3 +166,13 @@ The architectural approximations show a clear accuracy-versus-hardware trade-off
 The configurable MAC supports runtime selection between exact and approximate computation with signed INT32 accumulation.
 
 The design was exhaustively characterized at the multiplier level, verified with a self-checking MAC testbench, and synthesized using the SKY130 HD standard-cell library.
+
+---
+
+## Authors
+
+* Shrilakshmi V. Singanamalli
+* Dhanishta Nathan
+* Dr. Shylashree N (advisor)
+
+Designed at the Integrated Circuits and Systems (ICAS) lab, R V College of Engineering (RVCE).
